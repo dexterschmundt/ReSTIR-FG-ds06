@@ -108,9 +108,11 @@ void main(uint2 pixel: SV_DispatchThreadID)
             directLight += mi.eval(sd, dir, sg) * Li;
         }
 
+        */
+
         if (!kDisableDirectLight)
             outColor += directLight;
-        */
+        
 
         //Evaluate directly visible caustics
         float3 caustic = evaluateCausticReservoir(pixel, sg);
